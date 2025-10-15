@@ -14,6 +14,7 @@ public class AIBabyMaker
                 for(int i = 0; i < nursery.size(); i++)
                 	{
                 		System.out.println(nursery.get(i).getWeight());
+                		System.out.println("hello");
                 	}
 			}
 
